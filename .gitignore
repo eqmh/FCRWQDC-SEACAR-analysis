@@ -15,4 +15,7 @@ site_libs/*
 *.html
 Discrete WQ - 10006.txt
 *.zip
+*.svg
+*.png
+*.jpg
 **/*.quarto_ipynb
